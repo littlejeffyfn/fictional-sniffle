@@ -1,0 +1,90 @@
+# Domain Expansion – Infinite Void
+# User: Gojo Satoru
+# Source: Jujutsu Kaisen manga (Gege Akutami)
+
+entity:
+  name: Domain Expansion – Infinite Void
+  user: Gojo Satoru
+  source: Jujutsu Kaisen manga (Gege Akutami)
+
+domain_type:
+  barrier: closed-barrier
+  sure_hit: true  # sure-hit effect applies automatically to all targets inside
+  derived_from:
+    - Limitless
+    - Six Eyes
+
+spatial_properties:
+  space:
+    shape: spherical enclosed barrier
+    interior_visuals:
+      - black void background
+      - infinite repeating information patterns
+      - abstract cosmic imagery (light, shapes, symbols)
+    exterior_visibility: opaque barrier from outside
+  note: |
+    The interior is not literal outer space, but a conceptual visualization of "infinity."
+    Space does not behave physically; it exists to deliver the effect.
+
+activation:
+  method: hand sign + cursed energy expansion
+  speed: extremely fast (near-instant)
+  refinement_level: maximum
+  variants:
+    - normal deployment
+    - 0.2 seconds (Shibuya Incident)
+  selective_exclusion: Gojo can exclude individuals by touch at activation
+
+sure_hit_effect:
+  type: information overload
+  description: target receives infinite information simultaneously
+  scope:
+    - sensory input
+    - thoughts
+    - perception
+  effect_details:
+    targets_receive:
+      - everything they see
+      - everything they hear
+      - everything they think
+    causes:
+      movement: disabled
+      speech: disabled
+      thought_completion: impossible
+      awareness: conscious but non-functional
+  note: Victims are not instantly killed. They are paralyzed and mentally incapacitated. The mind is trapped in an infinite loop of perception without resolution.
+
+time_effect:
+  perceived_time: infinite
+  real_time: normal flow
+  post_domain_effects:
+    example: Shibuya 0.2s exposure
+    paralysis: minutes
+    cognitive_damage: temporary but severe
+
+user_immunity:
+  applies_to: Gojo Satoru
+  reason:
+    - Six Eyes processing
+    - Limitless mastery
+  note: Gojo alone can process infinite information without overload.
+
+limitations:
+  cursed_energy_cost: extremely high
+  collateral_damage_risk: severe
+  usage_context: restricted in populated areas
+  note: Gojo avoids full deployment near civilians. The 0.2s domain was used to minimize casualties.
+
+counterplay:
+  - stronger domain overwriting it
+  - domain amplification (partial mitigation, not immunity)
+  - leaving barrier instantly (rare/impractical)
+  note: Most characters cannot resist or survive exposure.
+
+# Machine-readable logic summary
+logic:
+  condition: target_inside_domain
+  action: apply infinite_information(target)
+  while domain_active:
+    - disable(target.actions)
+    - disable(target.thought_completion)
